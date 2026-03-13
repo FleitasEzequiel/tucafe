@@ -1,0 +1,16 @@
+---
+const { name, description, price } = Astro.props;
+---
+
+<div class="flex justify-between items-start gap-4">
+    <div class="space-y-1">
+        <h4 class="font-bold text-2xl">{name}</h4>
+        <p class="text-sm text-slate-600">
+            {description}
+        </p>
+        <div class="flex gap-2 pt-1">
+            <span class="text-[10px] font-bold text-slate-400 uppercase"></span>
+        </div>
+    </div>
+    <span class="font-bold text-primary shrink-0 text-2xl">${price}</span>
+</div>

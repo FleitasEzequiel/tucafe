@@ -1,0 +1,245 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Contacto | TuCafé - ¡Vamos de Fiesta!</title>
+    </head>
+    <body class="bg-background-light font-display text-[#1b100d]">
+        <Layout>
+            <div class="relative flex min-h-screen flex-col overflow-x-hidden">
+                <main class="flex-1 max-w-7xl mx-auto w-full px-6 py-12">
+                    <section class="mb-20">
+                        <div
+                            class="cartoon-border bg-white p-8 md:p-12 rounded-xl relative overflow-hidden"
+                        >
+                            <div class="absolute top-0 right-0 p-4 opacity-10">
+                                <span class="material-symbols-outlined text-9xl"
+                                    >chat_bubble</span
+                                >
+                            </div>
+                            <div class="relative z-10 max-w-2xl">
+                                <span
+                                    class="bg-primary/20 text-primary font-black px-4 py-1 rounded-full text-sm uppercase tracking-widest mb-4 inline-block"
+                                    >¡Di Hola!</span
+                                >
+                                <h2
+                                    class="text-5xl md:text-6xl font-black mb-6 leading-none"
+                                >
+                                    Déjanos un mensaje, <br /><span
+                                        class="text-primary italic"
+                                        >¡no seas tímido!</span
+                                    >
+                                </h2>
+                                <p
+                                    class="text-xl font-medium text-slate-700 mb-8 leading-relaxed"
+                                >
+                                    Ya sea que tengas antojo de un espresso
+                                    doble o tengas una idea loca para un nuevo
+                                    pastel, ¡somos todo oídos!
+                                </p>
+                            </div>
+                            <form
+                                class="grid grid-cols-1 md:grid-cols-2 gap-6 relative z-10"
+                            >
+                                <div class="flex flex-col gap-2">
+                                    <label class="font-bold uppercase text-sm"
+                                        >Tu Nombre</label
+                                    >
+                                    <input
+                                        class="cartoon-border rounded-lg bg-background-light p-4 focus:ring-0 focus:border-[#1b100d] placeholder:opacity-50 font-bold"
+                                        placeholder="Nombre de amante del café"
+                                        type="text"
+                                    />
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label class="font-bold uppercase text-sm"
+                                        >Correo Electrónico</label
+                                    >
+                                    <input
+                                        class="cartoon-border rounded-lg bg-background-light p-4 focus:ring-0 focus:border-[#1b100d] placeholder:opacity-50 font-bold"
+                                        placeholder="hola@increible.com"
+                                        type="email"
+                                    />
+                                </div>
+                                <div class="flex flex-col gap-2 md:col-span-2">
+                                    <label class="font-bold uppercase text-sm"
+                                        >Mensaje</label
+                                    >
+                                    <textarea
+                                        class="cartoon-border rounded-lg bg-background-light p-4 focus:ring-0 focus:border-[#1b100d] placeholder:opacity-50 font-bold"
+                                        placeholder="¿Qué tienes en mente?"
+                                        rows="4"></textarea>
+                                </div>
+                                <div class="md:col-span-2">
+                                    <button
+                                        class="cartoon-button w-full md:w-auto bg-primary text-white text-xl font-black py-4 px-12 rounded-xl border-[3px] border-[#1b100d] shadow-[6px_6px_0px_#1b100d] uppercase italic"
+                                        type="button">¡Enviar Mensaje!</button
+                                    >
+                                </div>
+                            </form>
+                        </div>
+                    </section>
+                    <section
+                        class="mb-20 grid grid-cols-1 lg:grid-cols-4 gap-8"
+                    >
+                        <div
+                            class="lg:col-span-3 cartoon-border bg-[#ffed4a] rounded-xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 relative overflow-hidden"
+                        >
+                            <div class="flex-1 relative z-10 w-full md:w-3/5">
+                                <div class="flex items-center gap-2 mb-4">
+                                    <span
+                                        class="material-symbols-outlined text-primary fill-1"
+                                        >celebration</span
+                                    >
+                                    <span
+                                        class="font-black uppercase tracking-tighter text-xl"
+                                        >Reserva de Eventos</span
+                                    >
+                                </div>
+                                <h3
+                                    class="text-4xl md:text-5xl font-black mb-4 leading-tight"
+                                >
+                                    ¡Organiza Tu <br /><span
+                                        class="bg-white px-2">Gran Fiesta</span
+                                    > Aquí!
+                                </h3>
+                                <p class="text-lg font-bold mb-6">
+                                    Cumpleaños, fiestas de oficina, ¡o
+                                    simplemente porque sí! Tenemos el espacio,
+                                    los granos y las vibras.
+                                </p>
+                                <ul class="space-y-2 mb-8 font-bold">
+                                    <li class="flex items-center gap-2">
+                                        <span
+                                            class="material-symbols-outlined text-primary"
+                                            >check_circle</span
+                                        > Menús de Fiesta Personalizados
+                                    </li>
+                                    <li class="flex items-center gap-2">
+                                        <span
+                                            class="material-symbols-outlined text-primary"
+                                            >check_circle</span
+                                        > Rincón Privado para Grupos
+                                    </li>
+                                    <li class="flex items-center gap-2">
+                                        <span
+                                            class="material-symbols-outlined text-primary"
+                                            >check_circle</span
+                                        > WiFi Gratis y Accesorios de Fiesta
+                                    </li>
+                                </ul>
+                                <button
+                                    class="cartoon-button bg-[#1b100d] text-white text-lg font-black py-3 px-8 rounded-lg border-[3px] border-[#1b100d] shadow-[4px_4px_0px_white] uppercase"
+                                    >Reservar la Fecha</button
+                                >
+                            </div>
+                            <div
+                                class="w-full md:w-2/5 xl:w-[45%] relative group"
+                            >
+                                <div
+                                    class="cartoon-border bg-white p-2 rotate-[2deg] transform transition-transform group-hover:rotate-0"
+                                >
+                                    <img
+                                        alt="Fiesta en Tu Café"
+                                        class="w-full h-64 object-cover rounded-md"
+                                        data-alt="Gente celebrando un cumpleaños con café y pastel"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpJcpd2NDEXasQe8etMqQqa5mE3AKXrWQzW010eSp9HCbEjlRv0qzI1caZegootMukqv0pc0mXeIwxaQwBCVLUyCa2WHPKcnYXSdMjTJ1sF7zjY6vCpdLGy6dHMBioMqjTYtjl5mfknYt7u5qg7nEQwsVngdBBdkk4T-YEgT66ll9S6RXMyqfgO65skKv2D7zNsTlb8AS735XcP89OHIBGVf8Ir8ucG52F1o4Wnr2r_EnO4Zi8jnPbKUIIguK2WDVzNRZZrNrD3GMo"
+                                    />
+                                </div>
+                                <div
+                                    class="absolute -bottom-4 -left-4 cartoon-border bg-primary p-3 rounded-full rotate-[-12deg]"
+                                >
+                                    <span
+                                        class="material-symbols-outlined text-white text-3xl"
+                                        >cake</span
+                                    >
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="lg:col-span-1 cartoon-border bg-white rounded-xl p-8 flex flex-col gap-6"
+                        >
+                            <h4
+                                class="text-2xl font-black uppercase italic border-b-4 border-primary pb-2 inline-block self-start"
+                            >
+                                Dónde y Cuándo
+                            </h4>
+                            <div class="flex flex-col gap-4">
+                                <div class="flex gap-4">
+                                    <div
+                                        class="bg-primary/10 p-3 rounded-lg border-2 border-[#1b100d] self-start"
+                                    >
+                                        <span
+                                            class="material-symbols-outlined text-primary"
+                                            >location_on</span
+                                        >
+                                    </div>
+                                    <div>
+                                        <p class="font-black uppercase text-sm">
+                                            Encuéntranos
+                                        </p>
+                                        <p class="font-bold">
+                                            123 Espresso Lane<br />Bean Town, BT
+                                            5678
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <div
+                                        class="bg-primary/10 p-3 rounded-lg border-2 border-[#1b100d] self-start"
+                                    >
+                                        <span
+                                            class="material-symbols-outlined text-primary"
+                                            >schedule</span
+                                        >
+                                    </div>
+                                    <div>
+                                        <p class="font-black uppercase text-sm">
+                                            Horario de Apertura
+                                        </p>
+                                        <div
+                                            class="font-bold text-sm space-y-1"
+                                        >
+                                            <div
+                                                class="flex justify-between gap-4"
+                                            >
+                                                <span>Lun - Vie</span>
+                                                <span>07:00 - 20:00</span>
+                                            </div>
+                                            <div
+                                                class="flex justify-between gap-4"
+                                            >
+                                                <span>Sábado</span>
+                                                <span>08:00 - 22:00</span>
+                                            </div>
+                                            <div
+                                                class="flex justify-between gap-4"
+                                            >
+                                                <span>Domingo</span>
+                                                <span>09:00 - 18:00</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="mt-auto pt-6 border-t-2 border-dashed border-[#1b100d]/20"
+                            >
+                                <p
+                                    class="font-black text-center text-primary uppercase animate-bounce"
+                                >
+                                    ¡Nos vemos pronto!
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                </main>
+            </div>
+        </Layout>
+    </body>
+</html>

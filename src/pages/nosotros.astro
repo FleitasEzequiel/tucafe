@@ -1,0 +1,566 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Tu Café</title>
+    </head>
+    <body class="bg-background-light font-display text-slate-900">
+        <Layout>
+            <div
+                class="relative flex min-h-screen w-full flex-col overflow-x-hidden"
+            >
+                <main
+                    class="layout-container flex flex-col px-6 md:px-20 py-8 gap-16"
+                >
+                    <!-- Hero Section: Nuestra Historia -->
+                    <section
+                        class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
+                    >
+                        <div class="flex flex-col gap-6">
+                            <span
+                                class="bg-accent-pink/30 text-primary font-black uppercase tracking-widest text-xs px-3 py-1 rounded-full w-fit border-2 border-primary"
+                                >Est. 2015</span
+                            >
+                            <h1
+                                class="text-5xl md:text-7xl font-black leading-[1.1] text-slate-900"
+                            >
+                                Nuestra Historia es <span class="text-primary"
+                                    >Agitada</span
+                                > No Revuelta.
+                            </h1>
+                            <p
+                                class="text-lg font-medium leading-relaxed text-slate-700"
+                            >
+                                Tu Café comenzó en un pequeño garaje con un gran
+                                sueño: hacer el latte perfecto en un espacio que
+                                se sienta como un abrazo cálido. Creemos que el
+                                café es más que cafeína: es la magia de tu
+                                mañana.
+                            </p>
+                            <div class="flex gap-4">
+                                <button
+                                    class="cartoon-button bg-primary text-white px-8 py-4 rounded-xl font-bold text-lg"
+                                    >Únete al Club</button
+                                >
+                                <button
+                                    class="cartoon-button bg-accent-blue text-slate-900 px-8 py-4 rounded-xl font-bold text-lg"
+                                    >El Menú</button
+                                >
+                            </div>
+                        </div>
+                        <div class="relative">
+                            <div
+                                class="cartoon-border rounded-2xl overflow-hidden bg-accent-yellow aspect-[4/3] flex items-center justify-center relative"
+                            >
+                                <!-- Illustrative placeholder -->
+                                <div
+                                    class="absolute inset-0 bg-[radial-gradient(#ec3713_1px,transparent_1px)] [background-size:20px_20px] opacity-20"
+                                >
+                                </div>
+                                <div
+                                    class="flex flex-col items-center gap-4 z-10"
+                                >
+                                    <span
+                                        class="material-symbols-outlined text-9xl text-slate-900"
+                                        >group_work</span
+                                    >
+                                    <p
+                                        class="font-black text-xl text-slate-900 uppercase"
+                                    >
+                                        Equipo Tu Café 2024
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Offset decoration -->
+                            <div
+                                class="absolute -bottom-4 -left-4 w-24 h-24 bg-accent-pink rounded-full border-4 border-slate-900 -z-10"
+                            >
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Our Mission -->
+                    <section
+                        class="bg-white cartoon-border rounded-3xl p-8 md:p-16 relative overflow-hidden"
+                    >
+                        <div
+                            class="absolute top-0 right-0 w-32 h-32 bg-accent-blue/20 rounded-bl-full border-l-4 border-b-4 border-slate-900/10"
+                        >
+                        </div>
+                        <div
+                            class="max-w-3xl mx-auto text-center flex flex-col gap-8"
+                        >
+                            <h2
+                                class="text-4xl font-black text-slate-900 italic underline decoration-accent-yellow decoration-8 underline-offset-4"
+                            >
+                                Nuestra Misión
+                            </h2>
+                            <p
+                                class="text-xl font-semibold leading-relaxed text-slate-800"
+                            >
+                                Creemos que el café debe saber bien y hacer el
+                                bien. Por eso nos asociamos directamente con
+                                agricultores para garantizar que cada grano se
+                                obtenga de forma ética, se pague de manera justa
+                                y se tueste a la perfección en nuestro divertido
+                                laboratorio.
+                            </p>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                <div
+                                    class="p-4 rounded-xl border-2 border-slate-900 bg-background-light"
+                                >
+                                    <span
+                                        class="material-symbols-outlined text-primary text-4xl mb-2"
+                                        >eco</span
+                                    >
+                                    <h3 class="font-black">100% Orgánico</h3>
+                                </div>
+                                <div
+                                    class="p-4 rounded-xl border-2 border-slate-900 bg-background-light"
+                                >
+                                    <span
+                                        class="material-symbols-outlined text-primary text-4xl mb-2"
+                                        >volunteer_activism</span
+                                    >
+                                    <h3 class="font-black">Comercio Directo</h3>
+                                </div>
+                                <div
+                                    class="p-4 rounded-xl border-2 border-slate-900 bg-background-light"
+                                >
+                                    <span
+                                        class="material-symbols-outlined text-primary text-4xl mb-2"
+                                        >local_fire_department</span
+                                    >
+                                    <h3 class="font-black">Pequeños Lotes</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Meet the Roasters -->
+                    <section class="flex flex-col gap-10">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-4xl font-black text-slate-900">
+                                Conoce a los <span class="bg-accent-yellow px-2"
+                                    >Tostadores</span
+                                >
+                            </h2>
+                            <div
+                                class="h-1 flex-1 mx-6 border-b-4 border-dashed border-slate-300"
+                            >
+                            </div>
+                        </div>
+                        <div
+                            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"
+                        >
+                            <!-- Roaster 1 -->
+                            <div class="group">
+                                <div
+                                    class="cartoon-border-sm rounded-xl bg-white p-4 transition-transform group-hover:-translate-y-2"
+                                >
+                                    <div
+                                        class="w-full aspect-square bg-accent-pink rounded-lg mb-4 border-2 border-slate-900 flex items-center justify-center"
+                                    >
+                                        <span
+                                            class="material-symbols-outlined text-6xl text-slate-900"
+                                            >face_3</span
+                                        >
+                                    </div>
+                                    <h3
+                                        class="font-black text-xl text-slate-900"
+                                    >
+                                        Maia
+                                    </h3>
+                                    <p
+                                        class="text-sm font-bold text-primary uppercase"
+                                    >
+                                        Cefeinadora en Jefe
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Roaster 2 -->
+                            <div class="group">
+                                <div
+                                    class="cartoon-border-sm rounded-xl bg-white p-4 transition-transform group-hover:-translate-y-2"
+                                >
+                                    <div
+                                        class="w-full aspect-square bg-accent-blue rounded-lg mb-4 border-2 border-slate-900 flex items-center justify-center"
+                                    >
+                                        <span
+                                            class="material-symbols-outlined text-6xl text-slate-900"
+                                            >face_6</span
+                                        >
+                                    </div>
+                                    <h3
+                                        class="font-black text-xl text-slate-900"
+                                    >
+                                        Leo
+                                    </h3>
+                                    <p
+                                        class="text-sm font-bold text-primary uppercase"
+                                    >
+                                        Encantador de Granos
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Roaster 3 -->
+                            <div class="group">
+                                <div
+                                    class="cartoon-border-sm rounded-xl bg-white p-4 transition-transform group-hover:-translate-y-2"
+                                >
+                                    <div
+                                        class="w-full aspect-square bg-accent-yellow rounded-lg mb-4 border-2 border-slate-900 flex items-center justify-center"
+                                    >
+                                        <span
+                                            class="material-symbols-outlined text-6xl text-slate-900"
+                                            >face_2</span
+                                        >
+                                    </div>
+                                    <h3
+                                        class="font-black text-xl text-slate-900"
+                                    >
+                                        Sam
+                                    </h3>
+                                    <p
+                                        class="text-sm font-bold text-primary uppercase"
+                                    >
+                                        Maestro de Molienda
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Roaster 4 -->
+                            <div class="group">
+                                <div
+                                    class="cartoon-border-sm rounded-xl bg-white p-4 transition-transform group-hover:-translate-y-2"
+                                >
+                                    <div
+                                        class="w-full aspect-square bg-accent-pink/50 rounded-lg mb-4 border-2 border-slate-900 flex items-center justify-center"
+                                    >
+                                        <span
+                                            class="material-symbols-outlined text-6xl text-slate-900"
+                                            >face_5</span
+                                        >
+                                    </div>
+                                    <h3
+                                        class="font-black text-xl text-slate-900"
+                                    >
+                                        Jax
+                                    </h3>
+                                    <p
+                                        class="text-sm font-bold text-primary uppercase"
+                                    >
+                                        Artista de Espuma
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- The Sanctuary -->
+                    <section
+                        class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center bg-accent-blue/10 rounded-3xl p-8 border-4 border-dashed border-accent-blue"
+                    >
+                        <div class="order-2 lg:order-1">
+                            <div
+                                class="cartoon-border rounded-2xl overflow-hidden bg-white aspect-video flex items-center justify-center relative"
+                            >
+                                <div
+                                    class="absolute inset-0 opacity-10"
+                                    style="background-image: radial-gradient(#000 2px, transparent 2px); background-size: 24px 24px;"
+                                >
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-8xl text-accent-blue"
+                                    >storefront</span
+                                >
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-6 order-1 lg:order-2">
+                            <h2 class="text-4xl font-black text-slate-900">
+                                El <span class="text-accent-blue"
+                                    >Santuario</span
+                                >
+                            </h2>
+                            <p
+                                class="text-lg font-medium leading-relaxed text-slate-700"
+                            >
+                                Nuestro café no es solo una tienda; es un
+                                santuario. Desde los cómodos pufs hasta las
+                                listas de reproducción indie alegres, cada
+                                rincón de Tu Café está diseñado para inspirar
+                                creatividad y conversación. Ven por el café,
+                                quédate por las vibras.
+                            </p>
+                            <ul
+                                class="flex flex-col gap-3 font-bold text-slate-900"
+                            >
+                                <li class="flex items-center gap-3">
+                                    <span
+                                        class="material-symbols-outlined text-primary"
+                                        >check_circle</span
+                                    > WiFi Gratuito de Alta Velocidad
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <span
+                                        class="material-symbols-outlined text-primary"
+                                        >check_circle</span
+                                    > Patio Apto para Mascotas
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <span
+                                        class="material-symbols-outlined text-primary"
+                                        >check_circle</span
+                                    > Galería de Artistas Locales
+                                </li>
+                            </ul>
+                        </div>
+                    </section>
+                </main>
+                <!-- Footer -->
+                <footer
+                    class="mt-auto border-t-4 border-slate-900 bg-white py-12 px-6 md:px-20"
+                >
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                        <div class="flex flex-col gap-4">
+                            <div class="relative h-0 w-0">
+                                <div
+                                    class="absolute -top-12 -left-4 rotate-12 scale-75"
+                                >
+                                    <svg
+                                        fill="none"
+                                        height="80"
+                                        viewBox="0 0 60 80"
+                                        width="60"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        ><ellipse
+                                            cx="30"
+                                            cy="40"
+                                            fill="#ec3713"
+                                            rx="25"
+                                            ry="35"
+                                            stroke="#1b100d"
+                                            stroke-width="4"></ellipse><path
+                                            d="M30 10C30 10 20 25 30 40C40 55 30 70 30 70"
+                                            stroke="#1b100d"
+                                            stroke-linecap="round"
+                                            stroke-width="4"></path><circle
+                                            cx="15"
+                                            cy="30"
+                                            fill="white"
+                                            r="4"
+                                            stroke="#1b100d"
+                                            stroke-width="2"></circle><circle
+                                            cx="45"
+                                            cy="30"
+                                            fill="white"
+                                            r="4"
+                                            stroke="#1b100d"
+                                            stroke-width="2"></circle><path
+                                            d="M22 55C25 58 35 58 38 55"
+                                            stroke="#1b100d"
+                                            stroke-linecap="round"
+                                            stroke-width="3"></path></svg
+                                    >
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 text-primary">
+                                <span
+                                    class="material-symbols-outlined text-3xl font-bold"
+                                    >coffee</span
+                                >
+                                <h2 class="text-2xl font-black">Aura Coffee</h2>
+                            </div>
+                            <p class="font-medium text-slate-600">
+                                Brewing joy and community since 2015. Your daily
+                                dose of magic.
+                            </p>
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <div class="relative h-0 w-0">
+                                <div
+                                    class="absolute -top-10 -right-8 -rotate-12 scale-50 opacity-80"
+                                >
+                                    <svg
+                                        fill="none"
+                                        height="100"
+                                        viewBox="0 0 100 100"
+                                        width="100"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        ><path
+                                            d="M30 40H70V80C70 85.5228 65.5228 90 60 90H40C34.4772 90 30 85.5228 30 80V40Z"
+                                            fill="#fffcf2"
+                                            stroke="#1b100d"
+                                            stroke-width="4"></path><path
+                                            d="M70 50C70 50 85 50 85 60C85 70 70 70 70 70"
+                                            stroke="#1b100d"
+                                            stroke-linecap="round"
+                                            stroke-width="4"></path><path
+                                            d="M40 10C40 10 35 20 40 30"
+                                            stroke="#ec3713"
+                                            stroke-linecap="round"
+                                            stroke-width="4"></path><path
+                                            d="M50 5C50 5 45 15 50 25"
+                                            stroke="#ec3713"
+                                            stroke-linecap="round"
+                                            stroke-width="4"></path><path
+                                            d="M60 10C60 10 55 20 60 30"
+                                            stroke="#ec3713"
+                                            stroke-linecap="round"
+                                            stroke-width="4"></path></svg
+                                    >
+                                </div>
+                            </div>
+                            <h4
+                                class="font-black text-lg uppercase tracking-wider"
+                            >
+                                Quick Links
+                            </h4>
+                            <nav
+                                class="flex flex-col gap-2 font-bold text-slate-600"
+                            >
+                                <a class="hover:text-primary" href="#"
+                                    >Our Menu</a
+                                >
+                                <a class="hover:text-primary" href="#"
+                                    >About Us</a
+                                >
+                                <a class="hover:text-primary" href="#"
+                                    >Gift Cards</a
+                                >
+                                <a class="hover:text-primary" href="#"
+                                    >Careers</a
+                                >
+                            </nav>
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <div class="relative h-0 w-0">
+                                <div
+                                    class="absolute bottom-0 -left-12 rotate-45 scale-75"
+                                >
+                                    <svg
+                                        fill="none"
+                                        height="50"
+                                        viewBox="0 0 80 50"
+                                        width="80"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        ><path
+                                            d="M10 40C10 40 20 10 40 10C60 10 70 40 70 40C70 40 60 35 40 35C20 35 10 40 10 40Z"
+                                            fill="#ffde59"
+                                            stroke="#1b100d"
+                                            stroke-width="4"></path><path
+                                            d="M25 15C25 15 30 30 25 35"
+                                            stroke="#1b100d"
+                                            stroke-width="2"></path><path
+                                            d="M55 15C55 15 50 30 55 35"
+                                            stroke="#1b100d"
+                                            stroke-width="2"></path></svg
+                                    >
+                                </div>
+                            </div>
+                            <h4
+                                class="font-black text-lg uppercase tracking-wider"
+                            >
+                                Visit Us
+                            </h4>
+                            <p class="font-bold text-slate-600">
+                                123 Espresso Lane<br />Bean Town, BT 54321
+                            </p>
+                            <p class="font-bold text-slate-600">
+                                Mon-Sun: 7am - 8pm
+                            </p>
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <div class="relative h-0 w-0">
+                                <div
+                                    class="absolute -top-8 left-1/2 -rotate-12 scale-50"
+                                >
+                                    <svg
+                                        fill="none"
+                                        height="80"
+                                        viewBox="0 0 60 80"
+                                        width="60"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        ><path
+                                            d="M30 70C30 70 55 50 55 30C55 10 30 5 30 5C30 5 5 10 5 30C5 50 30 70 30 70Z"
+                                            fill="#ec3713"
+                                            stroke="#1b100d"
+                                            stroke-width="4"></path><path
+                                            d="M30 5V70"
+                                            stroke="#1b100d"
+                                            stroke-width="2"></path><path
+                                            d="M30 20L50 15"
+                                            stroke="#1b100d"
+                                            stroke-width="2"></path><path
+                                            d="M30 35L50 30"
+                                            stroke="#1b100d"
+                                            stroke-width="2"></path><path
+                                            d="M30 20L10 15"
+                                            stroke="#1b100d"
+                                            stroke-width="2"></path><path
+                                            d="M30 35L10 30"
+                                            stroke="#1b100d"
+                                            stroke-width="2"></path></svg
+                                    >
+                                </div>
+                            </div>
+                            <h4
+                                class="font-black text-lg uppercase tracking-wider"
+                            >
+                                Follow the Vibe
+                            </h4>
+                            <div class="flex gap-4">
+                                <button
+                                    class="cartoon-button bg-accent-pink p-2 rounded-lg"
+                                    ><span class="material-symbols-outlined"
+                                        >share</span
+                                    ></button
+                                >
+                                <button
+                                    class="cartoon-button bg-accent-yellow p-2 rounded-lg"
+                                    ><span class="material-symbols-outlined"
+                                        >thumb_up</span
+                                    ></button
+                                >
+                                <button
+                                    class="cartoon-button bg-accent-blue p-2 rounded-lg"
+                                    ><span class="material-symbols-outlined"
+                                        >camera</span
+                                    ></button
+                                >
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="mt-12 pt-8 border-t-2 border-slate-100 text-center"
+                    >
+                        <p class="text-sm font-bold text-slate-400">
+                            © 2024 Aura Coffee. Hand-roasted with love.
+                        </p>
+                        <div
+                            class="flex justify-center gap-4 mt-4 opacity-40 scale-50"
+                        >
+                            <svg
+                                fill="#1b100d"
+                                height="25"
+                                viewBox="0 0 20 25"
+                                width="20"
+                                ><ellipse cx="10" cy="12.5" rx="8" ry="11"
+                                ></ellipse></svg
+                            ><svg
+                                class="rotate-45"
+                                fill="#1b100d"
+                                height="25"
+                                viewBox="0 0 20 25"
+                                width="20"
+                                ><ellipse cx="10" cy="12.5" rx="8" ry="11"
+                                ></ellipse></svg
+                            >
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </Layout>
+    </body>
+</html>
